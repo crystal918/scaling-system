@@ -27,3 +27,8 @@ Modular calculator using python
 ‎Result: 5.25
 ‎## 🎓 What I Learned
 ‎This project taught me how to write reusable functions, handle edge cases, and structure code professionally.
+
+‎*Author: [Aishat Ibrahim]  
+‎*Status: 200L Information Technology Student | Certified Python Developer  
+‎*Goal: Aspiring Data Analyst
+‎
